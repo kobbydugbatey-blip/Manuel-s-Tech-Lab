@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manuel Dugbatey’s engineering portfolio: electrical engineering, computer science, robotics, and hands-on projects.">
+  <title>Manuel Dugbatey | Manuel’s Tech Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Project Lab home">
+      <span class="brand-mark">PL</span>
+      <span>MANUEL'S <strong>TECH LAB</strong></span>
+    </a>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">☀</button>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#project">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#lessons">What I Learned</a>
+      <a href="#next">Next Steps</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="portfolio-section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="portfolio-photo-wrap">
+        <img class="portfolio-photo" src="manuel-profile.png" alt="Cinematic portrait of Manuel Dugbatey" loading="eager">
+        <span class="portrait-tag"><span class="portrait-dot"></span> BUILDER • LEARNER • INNOVATOR</span>
+      </div>
+      <div class="portfolio-copy">
+        <p class="eyebrow"><span class="dot"></span> WELCOME TO MANUEL’S TECH LAB</p>
+        <p class="portfolio-kicker">HELLO, I’M</p>
+        <h1 id="portfolio-title">MANUEL<br><span>DUGBATEY</span></h1>
+        <h2 class="portfolio-role">Aspiring Electrical &amp; Computer Engineer</h2>
+        <p class="portfolio-intro">I enjoy exploring how code, circuits, and creative problem-solving can become useful technology. This is where I document what I build, what I learn, and the questions I want to investigate next.</p>
+        <div class="portfolio-tags" aria-label="Areas of interest">
+          <span>Electrical Engineering</span><span>Computer Science</span><span>Robotics</span><span>Embedded Systems</span>
+        </div>
+        <div class="portfolio-links">
+          <a class="button button-primary" href="#project">Explore my projects <span aria-hidden="true">↘</span></a>
+          <a class="social-link" href="https://www.linkedin.com/in/manuel-dugbatey-5067b2417/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="social-link" href="https://www.youtube.com/@manuelgame7927" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        </div>
+        <p class="portfolio-motto"><span>“</span> Curiosity drives me. Persistence keeps me going. <span>”</span></p>
+      </div>
+      <div class="portfolio-coordinate" aria-hidden="true">PORTFOLIO / 2026</div>
+    </section>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> STUDENT ENGINEERING PROJECT</p>
+        <h1>Build. Test.<br><span>Learn. Rebuild.</span></h1>
+        <p class="hero-text">An experiment in reusing RC car components, exploring flight, and turning an unsuccessful drone attempt into a working remote-controlled boat.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#project">Explore the project <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#process">See the process</a>
+        </div>
+        <div class="hero-note"><span class="note-icon">↗</span><span>Real experiments. Honest results. Better questions.</span></div>
+      </div>
+      <div class="hero-art banner-slideshow" aria-label="Animated slideshow of Manuel’s technology projects">
+        <div class="banner-slides" aria-live="off">
+          <img class="banner-slide active" src="media/banner-slides/banner-01.png" alt="Manuel’s Tech Lab project banner 1" loading="eager">\n          <img class="banner-slide" src="media/banner-slides/banner-02.png" alt="Manuel’s Tech Lab project banner 2" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-03.png" alt="Manuel’s Tech Lab project banner 3" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-04.png" alt="Manuel’s Tech Lab project banner 4" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-05.png" alt="Manuel’s Tech Lab project banner 5" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-06.png" alt="Manuel’s Tech Lab project banner 6" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-07.png" alt="Manuel’s Tech Lab project banner 7" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-08.png" alt="Manuel’s Tech Lab project banner 8" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-09.png" alt="Manuel’s Tech Lab project banner 9" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-10.png" alt="Manuel’s Tech Lab project banner 10" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-11.jpg" alt="Manuel’s Tech Lab project banner 11" loading="lazy">\n          <img class="banner-slide" src="media/banner-slides/banner-12.webp" alt="Manuel’s Tech Lab project banner 12" loading="lazy">\n        </div>
+        <div class="banner-overlay"></div>
+        <div class="banner-slide-label"><span class="chip-dot teal"></span> MANUEL’S TECH LAB / PROJECT SHOWCASE</div>
+        <div class="banner-slide-count"><span id="banner-current">01</span> / 12</div>
+        <div class="banner-progress"><span></span></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Project overview">
+      <div><span class="stat-number">01</span><span class="stat-label">Curiosity-led project</span></div>
+      <div><span class="stat-number">02</span><span class="stat-label">Prototype directions</span></div>
+      <div><span class="stat-number">∞</span><span class="stat-label">Questions to explore</span></div>
+    </section>
+
+    <section class="section project-section" id="project">
+      <div class="section-heading">
+        <p class="eyebrow">01 / THE PROJECT</p>
+        <h2>One set of parts.<br><span>Two different ideas.</span></h2>
+      </div>
+      <div class="project-tabs" role="tablist" aria-label="Choose a project">
+        <button class="project-tab active" type="button" role="tab" aria-selected="true" aria-controls="drone-media" data-tab="drone"><span class="tab-number">01</span><span class="tab-icon">⌁</span><span><strong>DRONE</strong><small>Flight experiment</small></span><span class="tab-arrow">↗</span></button>
+        <button class="project-tab" type="button" role="tab" aria-selected="false" aria-controls="study-lamp" data-tab="lamp"><span class="tab-number">02</span><span class="tab-icon">✧</span><span><strong>STUDY LAMP</strong><small>Sustainable design</small></span><span class="tab-arrow">↗</span></button>
+        <button class="project-tab" type="button" role="tab" aria-selected="false" aria-controls="boat-project" data-tab="boat"><span class="tab-number">03</span><span class="tab-icon">⌁</span><span><strong>RC BOAT</strong><small>Repurposed system</small></span><span class="tab-arrow">↗</span></button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card interactive-card" data-category="prototype" tabindex="0" role="button" aria-label="Read details about the drone prototype" data-project="drone">
+          <div class="card-index">ATTEMPT A <span>↗</span></div>
+          <div class="card-visual drone-visual">
+            <div class="drone-shape"><span></span><i></i><b></b><em></em></div>
+            <div class="visual-cross cross-a">+</div><div class="visual-cross cross-b">+</div>
+          </div>
+          <h3>Exploring flight</h3>
+          <p>I reused motors, a circuit board, and a remote controller from an old RC toy car. With no commercial propellers available, I made simple prototypes from lightweight plastic.</p>
+          <div class="status status-learning"><span></span> Did not achieve lift</div>
+        </article>
+        <article class="project-card interactive-card" data-category="electronics" tabindex="0" role="button" aria-label="Read details about the remote-controlled boat" data-project="boat">
+          <div class="card-index">ATTEMPT B <span>↗</span></div>
+          <div class="card-visual boat-visual">
+            <div class="water-line water-one"></div><div class="water-line water-two"></div>
+            <div class="mini-boat"><div class="boat-cabin"></div></div>
+          </div>
+          <h3>Repurposing the system</h3>
+          <p>Instead of abandoning the components, I redesigned the build around a boat. Reusing the motors and control system led to a remote-controlled boat that operated on water.</p>
+          <div class="status status-success"><span></span> Working boat prototype</div>
+        </article>
+
+        <article class="project-card interactive-card" data-category="electronics" tabindex="0" role="button" aria-label="Read details about the recycled-material study lamp" data-project="lamp">
+          <div class="card-index">PROJECT 02 <span>↗</span></div>
+          <div class="card-visual lamp-visual"><div class="lamp-glow"></div><div class="lamp-bulb"></div><div class="lamp-neck"></div><div class="lamp-base"></div></div>
+          <h3>Recycled-material study lamp</h3>
+          <p>A study lamp made from reused plastic materials, LEDs, and recyclable items for an environmental innovation competition.</p>
+          <div class="status status-success"><span></span> 3rd-place competition project</div>
+        </article>
+      </div>
+      <section class="project-media-block project-panel" id="drone-media" role="tabpanel" aria-labelledby="drone-media-title">
+        <img class="project-banner" src="media/drone-banner.svg" alt="High-tech drone project banner with a quadcopter illustration">
+        <div class="media-intro">
+          <img src="media/manuel-drone-intro.jpg" alt="Manuel introducing his drone prototype project" loading="lazy">
+          <div><p class="eyebrow">PROJECT 01 / BUILDER'S LOG</p><h3 id="drone-media-title">Inside the drone experiment</h3>
+          <p>I explored whether components from an old remote-controlled toy car could be reused in a drone. The clips and photographs below document parts of the build and the prototype experiments. The drone did not achieve lift, but the process gave me practical experience with repurposed components and iterative design.</p></div>
+        </div>
+        <div class="media-category-heading"><span>01</span><div><h4>Recorded video evidence</h4><p>Original clips from the build and prototype sessions.</p></div></div>
+        <div class="media-grid">
+          
+          <article class="media-card">
+            <div class="media-card-top"><span>Drone log / 01</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/drone/drone-clip-01.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Drone Log recording 01</p>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card-top"><span>Drone log / 02</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/drone/drone-clip-02.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Drone Log recording 02</p>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card-top"><span>Drone log / 03</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/drone/drone-clip-03.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Drone Log recording 03</p>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card-top"><span>Drone log / 04</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/drone/drone-clip-04.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Drone Log recording 04</p>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card-top"><span>Drone log / 05</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/drone/drone-clip-05.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Drone Log recording 05</p>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card-top"><span>Drone log / 06</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/drone/drone-clip-06.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Drone Log recording 06</p>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card-top"><span>Drone log / 07</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/drone/drone-clip-07.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Drone Log recording 07</p>
+          </article>
+        </div>
+        <div class="media-category-heading"><span>02</span><div><h4>Build photographs</h4><p>Selected views of the components and prototype.</p></div></div>
+        <div class="project-image-grid">
+          
+          <figure class="project-image-card">
+            <img src="media/drone/drone-photo-01.jpeg" alt="Drone project photograph 1" loading="lazy">
+            <figcaption>PROJECT PHOTO / 01</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/drone/drone-photo-02.jpeg" alt="Drone project photograph 2" loading="lazy">
+            <figcaption>PROJECT PHOTO / 02</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/drone/drone-photo-03.jpeg" alt="Drone project photograph 3" loading="lazy">
+            <figcaption>PROJECT PHOTO / 03</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/drone/drone-photo-04.jpg" alt="Drone project photograph 4" loading="lazy">
+            <figcaption>PROJECT PHOTO / 04</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/drone/drone-photo-05.jpg" alt="Drone project photograph 5" loading="lazy">
+            <figcaption>PROJECT PHOTO / 05</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="boat-project-panel project-media-block project-panel" id="boat-project" role="tabpanel" aria-labelledby="boat-project-title" hidden>
+        <img class="project-banner" src="media/boat-banner.svg" alt="High-tech RC boat project banner with a remote-controlled boat illustration">
+        <div class="boat-feature-grid">
+          <div><p class="eyebrow">PROJECT 03 / ADAPTIVE ENGINEERING</p><h3 id="boat-project-title">A second life for the RC system</h3><p class="boat-lead">When the drone prototype did not achieve lift, I looked for another way to use the available components. I adapted the motors and remote-control system into a boat that operated on water.</p>
+          <div class="boat-facts"><article><span>01</span><strong>Reused electronics</strong><p>Kept the remote controller, circuit board and motors from the original toy car system.</p></article><article><span>02</span><strong>Changed the application</strong><p>Shifted from an aerial prototype to a water-based design better suited to the components.</p></article><article><span>03</span><strong>Working outcome</strong><p>The rebuilt system became a functioning remote-controlled boat prototype.</p></article></div></div>
+          <div class="boat-illustration"><div class="boat-radar"></div><div class="boat-hull"><i></i><b></b></div><span class="boat-label">RC SYSTEM / ACTIVE</span></div>
+        </div>
+        <div class="boat-media-showcase">
+          <div class="media-category-heading"><span>01</span><div><h4>RC boat gallery</h4><p>A closer look at the completed remote-controlled boat.</p></div></div>
+          <div class="project-image-grid boat-image-grid">
+            <figure class="project-image-card">
+              <img src="media/boat/boat-photo-01.jpeg" alt="Manuel’s completed remote-controlled boat prototype" loading="lazy">
+              <figcaption>RC BOAT / PROJECT PHOTO</figcaption>
+            </figure>
+          </div>
+          <div class="media-category-heading boat-video-heading"><span>02</span><div><h4>Boat in action</h4><p>Video clips documenting the RC boat prototype.</p></div></div>
+          <div class="boat-video-grid">
+            <figure class="boat-video-card">
+              <video controls preload="metadata" playsinline>
+                <source src="media/boat/boat-clip-01.mp4" type="video/mp4">
+                Your browser does not support the video element.
+              </video>
+              <figcaption>BOAT TEST / VIDEO 01</figcaption>
+            </figure>
+            <figure class="boat-video-card">
+              <video controls preload="metadata" playsinline>
+                <source src="media/boat/boat-clip-02.mp4" type="video/mp4">
+                Your browser does not support the video element.
+              </video>
+              <figcaption>BOAT TEST / VIDEO 02</figcaption>
+            </figure>
+            <figure class="boat-video-card">
+              <video controls preload="metadata" playsinline>
+                <source src="media/boat/boat-clip-03.mp4" type="video/mp4">
+                Your browser does not support the video element.
+              </video>
+              <figcaption>BOAT TEST / VIDEO 03</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="study-lamp-section section project-panel" id="study-lamp" role="tabpanel" aria-labelledby="lamp-project-title" hidden>
+      <img class="project-banner" src="media/lamp-banner.svg" alt="High-tech study lamp project banner with an illuminated recycled-material lamp">
+      <div class="section-heading">
+        <p class="eyebrow">PROJECT 02 / SUSTAINABLE DESIGN</p>
+        <h2 id="lamp-project-title">A study lamp built<br><span>from reused materials.</span></h2>
+      </div>
+      <div class="media-intro lamp-intro">
+        <img src="media/manuel-lamp-intro.jpg" alt="Manuel introducing his recycled-material study lamp project" loading="lazy">
+        <div><p class="eyebrow">DESIGNED AND BUILT BY MANUEL</p><h3>Light from things we can reuse</h3>
+        <p>I built this study lamp for a competition using plastic materials, LEDs, and other recyclable items. The project challenged me to think creatively about how discarded materials could be turned into something useful.</p>
+        <div class="portfolio-tags"><span>LED lighting</span><span>Recycled plastics</span><span>Sustainable design</span></div></div>
+      </div>
+      <div class="lamp-showcase">
+        <div class="certificate-column">
+          <div class="certificate-heading"><span class="certificate-seal">★</span><div><p class="eyebrow">RECOGNITION / 2023</p><h3>Third-place award</h3></div></div>
+          <p class="certificate-copy"><strong>3rd Position</strong> in the “Earth Day Plastic Recycling Challenge for Young People,” held to commemorate Earth Day 2023 in Ghana.</p>
+          <p class="certificate-date">1 JUNE 2023 <span>•</span> GHANA</p>
+          <a class="certificate-link" href="media/study-lamp/third-place-certificate.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="media/study-lamp/third-place-certificate.jpeg" alt="Certificate presented to Manuel Dugbatey for placing third in the Earth Day Plastic Recycling Challenge for Young People" loading="lazy">
+            <span>VIEW CERTIFICATE ↗</span>
+          </a>
+        </div>
+        <div class="lamp-gallery-column">
+          <div class="media-category-heading"><span>01</span><div><h4>Study lamp gallery</h4><p>Different views of the finished lamp and its recycled construction.</p></div></div>
+          <div class="project-image-grid lamp-image-grid">
+            
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-01.jpeg" alt="Study lamp project photograph 1" loading="lazy">
+            <figcaption>PROJECT PHOTO / 01</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-02.jpeg" alt="Study lamp project photograph 2" loading="lazy">
+            <figcaption>PROJECT PHOTO / 02</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-03.jpeg" alt="Study lamp project photograph 3" loading="lazy">
+            <figcaption>PROJECT PHOTO / 03</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-04.jpeg" alt="Study lamp project photograph 4" loading="lazy">
+            <figcaption>PROJECT PHOTO / 04</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-05.jpeg" alt="Study lamp project photograph 5" loading="lazy">
+            <figcaption>PROJECT PHOTO / 05</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-06.jpeg" alt="Study lamp project photograph 6" loading="lazy">
+            <figcaption>PROJECT PHOTO / 06</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-07.jpeg" alt="Study lamp project photograph 7" loading="lazy">
+            <figcaption>PROJECT PHOTO / 07</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-08.jpeg" alt="Study lamp project photograph 8" loading="lazy">
+            <figcaption>PROJECT PHOTO / 08</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-09.jpeg" alt="Study lamp project photograph 9" loading="lazy">
+            <figcaption>PROJECT PHOTO / 09</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-10.jpeg" alt="Study lamp project photograph 10" loading="lazy">
+            <figcaption>PROJECT PHOTO / 10</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-11.jpeg" alt="Study lamp project photograph 11" loading="lazy">
+            <figcaption>PROJECT PHOTO / 11</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-12.jpeg" alt="Study lamp project photograph 12" loading="lazy">
+            <figcaption>PROJECT PHOTO / 12</figcaption>
+          </figure>
+
+          <figure class="project-image-card">
+            <img src="media/study-lamp/lamp-photo-13.jpg" alt="Study lamp project photograph 13" loading="lazy">
+            <figcaption>PROJECT PHOTO / 13</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+      <div class="media-category-heading"><span>02</span><div><h4>Light-up demonstrations</h4><p>Video recordings showing the lamp in operation.</p></div></div>
+      <div class="media-grid lamp-video-grid">
+        
+          <article class="media-card">
+            <div class="media-card-top"><span>Lamp demo / 01</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/study-lamp/lamp-clip-01.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Lamp Demo recording 01</p>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card-top"><span>Lamp demo / 02</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/study-lamp/lamp-clip-02.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Lamp Demo recording 02</p>
+          </article>
+
+          <article class="media-card">
+            <div class="media-card-top"><span>Lamp demo / 03</span><span class="media-live">VIDEO</span></div>
+            <video controls playsinline preload="metadata">
+              <source src="media/study-lamp/lamp-clip-03.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <p>Lamp Demo recording 03</p>
+          </article>
+      </div>
+    </section>
+
+    <section class="process-section" id="process">
+      <div class="section-heading">
+        <p class="eyebrow">02 / THE PROCESS</p>
+        <h2>Engineering is a process,<br><span>not a straight line.</span></h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-number">01</span><div><h3>Investigate</h3><p>Study the parts available and ask what each motor, circuit, and control system could do.</p></div></article>
+        <article class="timeline-item"><span class="timeline-number">02</span><div><h3>Prototype</h3><p>Assemble the components and test different arrangements instead of waiting for perfect materials.</p></div></article>
+        <article class="timeline-item"><span class="timeline-number">03</span><div><h3>Evaluate</h3><p>The drone did not fly. That result showed that the design needed more investigation and testing.</p></div></article>
+        <article class="timeline-item"><span class="timeline-number">04</span><div><h3>Adapt</h3><p>Reuse the available electronics in a different design and create a working RC boat.</p></div></article>
+      </div>
+    </section>
+
+    <section class="lessons-section" id="lessons">
+      <div class="lesson-copy">
+        <p class="eyebrow">03 / WHAT I LEARNED</p>
+        <h2>Failure can be<br><span>useful data.</span></h2>
+        <p>The drone attempt did not produce the result I wanted, but it gave me a practical reason to ask better engineering questions. I learned to work with limited materials, test ideas, and rethink a design when the evidence points in another direction.</p>
+      </div>
+      <div class="lesson-points">
+        <div><span>01</span><p><strong>Resourcefulness</strong><br>Make thoughtful use of available components.</p></div>
+        <div><span>02</span><p><strong>Iteration</strong><br>Change one part of a design, test, and observe.</p></div>
+        <div><span>03</span><p><strong>Adaptability</strong><br>Find another useful direction when an idea does not work.</p></div>
+      </div>
+    </section>
+
+    <section class="next-section" id="next">
+      <div>
+        <p class="eyebrow">04 / WHAT'S NEXT</p>
+        <h2>More questions.<br><span>Better prototypes.</span></h2>
+        <p>My next steps are to document the circuit, understand motor and power requirements more carefully, and improve the boat's stability and control.</p>
+      </div>
+      <div class="next-panel">
+        <div class="panel-top"><span class="panel-dot"></span><span>FUTURE TEST PLAN</span></div>
+        <ul>
+          <li><span>01</span> Sketch and label the circuit</li>
+          <li><span>02</span> Record motor and battery specifications</li>
+          <li><span>03</span> Test control range and stability</li>
+          <li><span>04</span> Document results with photos and notes</li>
+        </ul>
+        <p class="panel-foot">PLAN → BUILD → TEST → IMPROVE</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <p class="eyebrow">05 / GET IN TOUCH</p>
+        <h2>Have a question<br><span>or an idea?</span></h2>
+        <p class="contact-intro">Send a message about the project, engineering, or a possible collaboration.</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <label for="contact-name">Your name</label>
+        <input id="contact-name" name="name" type="text" placeholder="Name" required>
+        <label for="contact-email">Your email</label>
+        <input id="contact-email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+        <button class="button button-primary" type="submit">Prepare message <span aria-hidden="true">↗</span></button>
+        <p class="form-note">This opens your email app. Add your email address in script.js before publishing.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-mark">MT</span><span>MANUEL'S <strong>TECH LAB</strong></span></a>
+    <p>Built to document curiosity and engineering practice.</p>
+    <a class="back-top" href="#home">Back to top ↑</a>
+  </footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+    <p class="eyebrow" id="dialog-kicker">PROJECT DETAILS</p>
+    <h2 id="dialog-title">Project title</h2>
+    <p id="dialog-description"></p>
+    <ul id="dialog-points"></ul>
+  </dialog>
+
+  <button class="chat-launcher" id="chat-launcher" type="button" aria-label="Open project assistant">?</button>
+  <section class="chat-panel" id="chat-panel" aria-label="Project assistant" hidden>
+    <div class="chat-heading"><div><strong>Project assistant</strong><small>Quick answers about this website</small></div><button id="chat-close" type="button" aria-label="Close assistant">×</button></div>
+    <div class="chat-messages" id="chat-messages" aria-live="polite">
+      <p class="bot-message">Hi! Ask me about the drone attempt, study lamp, RC boat, or the engineering process.</p>
+    </div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" type="text" placeholder="Ask a project question..." aria-label="Your question" required>
+      <button type="submit" aria-label="Send message">↑</button>
+    </form>
+    <p class="chat-disclaimer">Demo assistant: answers are based on information on this project page.</p>
+  </section>
+</body>
+</html>
